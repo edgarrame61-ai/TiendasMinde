@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiendas Minde | Decoración Elegante para Eventos</title>
+  <meta name="description" content="Decoración elegante con globos, telas, flores naturales y artificiales para XV años, bodas, cumpleaños y graduaciones. Packs y diseños a medida." />
+  
+  <!-- Fuentes elegantes de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --beige-bg: #FAF6F1;
+      --beige-card: #FFFFFF;
+      --beige-soft: #F2E8DF;
+      --gold: #C5A059;
+      --gold-dark: #A6823C;
+      --rose-gold: #D49A89;
+      --rose-gold-soft: #EEDAD3;
+      --text-dark: #3B332E;
+      --text-muted: #73665E;
+      --shadow-soft: 0 12px 32px rgba(166, 130, 60, 0.08);
+      --transition: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--beige-bg);
+      color: var(--text-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    /* Partículas doradas flotantes sutiles (Canvas) */
+    #sparkle-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
+    }
+
+    /* Navegación */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 100;
+      background: rgba(250, 246, 241, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+      transition: var(--transition);
+    }
+
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      text-decoration: none;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .logo span {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.8rem;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-dark);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .btn-nav {
+      background: linear-gradient(135deg, var(--gold), var(--rose-gold));
+      color: #fff !important;
+      padding: 0.55rem 1.25rem;
+      border-radius: 50px;
+      font-weight: 500;
+      box-shadow: 0 4px 15px rgba(212, 154, 137, 0.35);
+    }
+
+    .btn-nav:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(197, 160, 89, 0.45);
+    }
+
+    /* Botón menú móvil */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.6rem;
+      color: var(--text-dark);
+      cursor: pointer;
+    }
+
+    /* Hero / Portada */
+    .hero {
+      min-height: 100vh;
+      padding: 7rem 1.5rem 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      background: radial-gradient(circle at top right, var(--rose-gold-soft), transparent 45%),
+                  radial-gradient(circle at bottom left, var(--beige-soft), transparent 50%);
+    }
+
+    .hero-grid {
+      max-width: 1180px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.4rem 1rem;
+      background-color: var(--beige-soft);
+      color: var(--gold-dark);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: 50px;
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 5vw, 4.2rem);
+      color: var(--text-dark);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      max-width: 540px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: linear-gradient(135deg, var(--gold), var(--rose-gold));
+      color: #fff;
+      text-decoration: none;
+      padding: 0.95rem 2rem;
+      border-radius: 50px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      box-shadow: 0 10px 25px rgba(212, 154, 137, 0.4);
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(197, 160, 89, 0.5);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: transparent;
+      color: var(--text-dark);
+      text-decoration: none;
+      padding: 0.95rem 1.8rem;
+      border-radius: 50px;
+      border: 1px solid var(--gold);
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .btn-secondary:hover {
+      background: var(--beige-soft);
+    }
+
+    /* Marco elegante de imagen principal con efecto flotante */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .arch-frame {
+      width: 100%;
+      max-width: 430px;
+      height: 530px;
+      border-radius: 220px 220px 24px 24px;
+      overflow: hidden;
+      border: 6px solid #fff;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      animation: gentleFloat 6s ease-in-out infinite;
+    }
+
+    .arch-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+
+    .arch-frame:hover img {
+      transform: scale(1.05);
+    }
+
+    .floating-tag {
+      position: absolute;
+      bottom: 24px;
+      left: -15px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 0.9rem 1.3rem;
+      border-radius: 16px;
+      box-shadow: var(--shadow-soft);
+      border-left: 4px solid var(--rose-gold);
+      font-size: 0.85rem;
+    }
+
+    .floating-tag strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      color: var(--gold-dark);
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* Secciones generales */
+    section {
+      padding: 5.5rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .section-header span {
+      color: var(--rose-gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .section-header h2 {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      margin: 0.4rem 0 0.8rem;
+      color: var(--text-dark);
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--rose-gold));
+      margin: 1rem auto 0;
+    }
+
+    /* Eventos que decoramos (Grid de 4 tarjetas) */
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .event-card {
+      background: var(--beige-card);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(197, 160, 89, 0.15);
+      transition: var(--transition);
+    }
+
+    .event-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+    }
+
+    .event-img {
+      height: 230px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .event-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+
+    .event-card:hover .event-img img {
+      transform: scale(1.08);
+    }
+
+    .event-body {
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .event-body h3 {
+      font-size: 1.55rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-dark);
+    }
+
+    .event-body p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Materiales y Elementos */
+    .materials-section {
+      background-color: var(--beige-soft);
+    }
+
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .material-item {
+      background: rgba(255, 255, 255, 0.75);
+      padding: 2rem 1.5rem;
+      border-radius: 18px;
+      text-align: center;
+      border: 1px solid rgba(197, 160, 89, 0.2);
+      transition: var(--transition);
+    }
+
+    .material-item:hover {
+      background: #fff;
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .material-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--rose-gold-soft), var(--beige-soft));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: var(--gold-dark);
+    }
+
+    .material-item h3 {
+      font-size: 1.4rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .material-item p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Paquetes y Modalidades (MXN) */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .package-card {
+      background: var(--beige-card);
+      border-radius: 22px;
+      padding: 2.4rem 2rem;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid rgba(197, 160, 89, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      transition: var(--transition);
+    }
+
+    .package-card.featured {
+      border: 2px solid var(--gold);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDF8F3 100%);
+    }
+
+    .ribbon {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--rose-gold);
+      color: #fff;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 0.3rem 0.8rem;
+      border-radius: 50px;
+    }
+
+    .package-card h3 {
+      font-size: 1.75rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin: 0.8rem 0 1.2rem;
+    }
+
+    .price small {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 400;
+      color: var(--text-muted);
+    }
+
+    .package-list {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+
+    .package-list li {
+      padding: 0.45rem 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-bottom: 1px dashed rgba(197, 160, 89, 0.25);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .package-list li::before {
+      content: "✦";
+      color: var(--gold);
+      font-size: 0.85rem;
+    }
+
+    /* Galería con Filtro */
+    .filter-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-btn {
+      background: #fff;
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      color: var(--text-dark);
+      padding: 0.5rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--gold);
+      color: #fff;
+      border-color: var(--gold);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .gallery-item {
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      height: 290px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(59, 51, 46, 0.78), transparent 55%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.4rem;
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-overlay h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+    }
+
+    .gallery-overlay span {
+      font-size: 0.8rem;
+      color: var(--rose-gold-soft);
+    }
+
+    /* Cómo funciona */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      text-align: center;
+    }
+
+    .step-box {
+      padding: 1.5rem;
+    }
+
+    .step-number {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 1rem;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold);
+      color: var(--gold-dark);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+    }
+
+    .step-box h3 {
+      font-size: 1.35rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .step-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Testimonios */
+    .testimonials-section {
+      background: var(--beige-soft);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .testimonial-card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: var(--shadow-soft);
+      border-top: 3px solid var(--rose-gold);
+    }
+
+    .stars {
+      color: var(--gold);
+      letter-spacing: 2px;
+      margin-bottom: 0.8rem;
+      font-size: 0.95rem;
+    }
+
+    .testimonial-card p {
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+    }
+
+    .client-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+    }
+
+    .client-event {
+      font-size: 0.8rem;
+      color: var(--rose-gold);
+    }
+
+    /* Preguntas Frecuentes (Acordeón) */
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: #fff;
+      border-radius: 14px;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(197, 160, 89, 0.2);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 1.25rem 1.5rem;
+      text-align: left;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--text-dark);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+    }
+
+    .faq-question span {
+      color: var(--gold);
+      font-size: 1.3rem;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item.active .faq-question span {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.4s ease;
+      padding: 0 1.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 220px;
+      padding: 0 1.5rem 1.3rem;
+    }
+
+    /* Cotizador Rápido hacia WhatsApp */
+    .cta-box {
+      background: linear-gradient(135deg, #FFFDFB 0%, var(--rose-gold-soft) 100%);
+      border: 1px solid rgba(197, 160, 89, 0.35);
+      border-radius: 28px;
+      padding: 3.2rem 2rem;
+      box-shadow: var(--shadow-soft);
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .quote-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.1rem;
+      margin-top: 2rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .form-group label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .form-group input, .form-group select {
+      padding: 0.8rem 1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(197, 160, 89, 0.4);
+      background: #fff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      outline: none;
+    }
+
+    .form-group input:focus, .form-group select:focus {
+      border-color: var(--gold);
+    }
+
+    .form-submit {
+      grid-column: 1 / -1;
+      text-align: center;
+      margin-top: 0.8rem;
+    }
+
+    /* Botón flotante de WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25D366;
+      color: #fff;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
+      z-index: 998;
+      text-decoration: none;
+      transition: transform 0.3s ease;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    .whatsapp-float svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+
+    /* Footer */
+    footer {
+      background: #2F2824;
+      color: #EAE0D5;
+      padding: 3.5rem 1.5rem 2rem;
+      text-align: center;
+    }
+
+    footer .logo {
+      justify-content: center;
+      color: #fff;
+      margin-bottom: 0.8rem;
+    }
+
+    footer p {
+      font-size: 0.88rem;
+      color: #C7B9AE;
+      max-width: 500px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .footer-links a {
+      color: var(--rose-gold-soft);
+      text-decoration: none;
+      font-size: 0.88rem;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 1.5rem;
+      font-size: 0.8rem;
+      color: #9E8F84;
+    }
+
+    /* Animaciones suaves al hacer scroll (Reveal) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsivo para celular */
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-buttons {
+        justify-content: center;
+      }
+      .arch-frame {
+        height: 420px;
+      }
+      .floating-tag {
+        left: 10px;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--beige-bg);
+        flex-direction: column;
+        padding: 1.5rem;
+        border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+      }
+      nav ul.open {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Destellos dorados sutiles de fondo -->
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Barra de navegación -->
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="logo">Tiendas <span>Minde</span></a>
+      <button class="menu-toggle" aria-label="Abrir menú" onclick="toggleMenu()">☰</button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#eventos" onclick="closeMenu()">Eventos</a></li>
+          <li><a href="#elementos" onclick="closeMenu()">Detalles</a></li>
+          <li><a href="#paquetes" onclick="closeMenu()">Paquetes</a></li>
+          <li><a href="#galeria" onclick="closeMenu()">Galería</a></li>
+          <li><a href="#faq" onclick="closeMenu()">Dudas</a></li>
+          <li><a href="#cotizar" class="btn-nav" onclick="closeMenu()">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Portada / Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-grid">
+      <div class="reveal">
+        <span class="badge">Diseño & Ambientación de Eventos</span>
+        <h1>Creamos escenarios inolvidables para tus <em>momentos especiales</em></h1>
+        <p>En <strong>Tiendas Minde</strong> transformamos cada celebración con arreglos exclusivos de globos, telas vaporosas, flores naturales y artificiales. Diseños a medida y packs listos para celebrar.</p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/522283555664?text=Hola%20Tiendas%20Minde%2C%20me%20gustar%C3%ADa%20cotizar%20una%20decoraci%C3%B3n%20para%20mi%20evento." target="_blank" rel="noopener" class="btn-primary">
+            Cotizar por WhatsApp
+          </a>
+          <a href="#galeria" class="btn-secondary">Ver inspiración</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="arch-frame">
+          <!-- REEMPLAZAR IMAGEN: Foto principal de portada -->
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Decoración elegante con flores y telas - Tiendas Minde">
+        </div>
+        <div class="floating-tag">
+          <strong>Globos • Telas • Flores</strong>
+          <span>Packs completos y diseños a medida</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eventos que decoramos -->
+  <section id="eventos">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Nuestras Especialidades</span>
+        <h2>Celebraciones con sello propio</h2>
+        <p>Adaptamos cada montaje al estilo, paleta de colores y espacio de tu evento.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="events-grid">
+        <div class="event-card reveal">
+          <div class="event-img">
+            <!-- REEMPLAZAR IMAGEN: XV Años -->
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Decoración XV Años">
+          </div>
+          <div class="event-body">
+            <h3>XV Años</h3>
+            <p>Escenarios de ensueño, backs principales, mesas de honor y detalles brillantes para una noche mágica.</p>
+          </div>
+        </div>
+
+        <div class="event-card reveal">
+          <div class="event-img">
+            <!-- REEMPLAZAR IMAGEN: Bodas -->
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Decoración Bodas">
+          </div>
+          <div class="event-body">
+            <h3>Bodas</h3>
+            <p>Ambientes románticos con telas drapeadas, arreglos florales finos e iluminación cálida y sofisticada.</p>
+          </div>
+        </div>
+
+        <div class="event-card reveal">
+          <div class="event-img">
+            <!-- REEMPLAZAR IMAGEN: Cumpleaños -->
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Decoración Fiestas de Cumpleaños">
+          </div>
+          <div class="event-body">
+            <h3>Cumpleaños</h3>
+            <p>Guirnaldas orgánicas de globos, mamparas personalizadas y temáticas elegantes para todas las edades.</p>
+          </div>
+        </div>
+
+        <div class="event-card reveal">
+          <div class="event-img">
+            <!-- REEMPLAZAR IMAGEN: Graduaciones -->
+            <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=80" alt="Decoración Graduaciones">
+          </div>
+          <div class="event-body">
+            <h3>Graduaciones</h3>
+            <p>Sets fotográficos modernos, arcos conmemorativos y detalles en tonos metálicos para celebrar tu logro.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Elementos y Materiales -->
+  <section id="elementos" class="materials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Texturas & Acabados</span>
+        <h2>El arte en cada detalle</h2>
+        <p>Combinamos materiales de alta calidad para lograr armonía visual en cada rincón.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="materials-grid">
+        <div class="material-item reveal">
+          <div class="material-icon">🎈</div>
+          <h3>Arte en Globos</h3>
+          <p>Arcos orgánicos, columnas, cascadas y acabados cromados, mate o doble capa en tonos personalizados.</p>
+        </div>
+
+        <div class="material-item reveal">
+          <div class="material-icon">✨</div>
+          <h3>Telas y Cortinajes</h3>
+          <p>Caídas suaves en gasa, tul y satén que aportan movimiento, altura y elegancia al escenario.</p>
+        </div>
+
+        <div class="material-item reveal">
+          <div class="material-icon">🌸</div>
+          <h3>Flores Naturales y Artificiales</h3>
+          <p>Composiciones florales frescas o de seda premium según el estilo y duración de tu evento.</p>
+        </div>
+
+        <div class="material-item reveal">
+          <div class="material-icon">🕯️</div>
+          <h3>Mobiliario y Complementos</h3>
+          <p>Mamparas, cilindros, bases doradas, letreros neón y centros de mesa coordinados.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modalidades y Paquetes -->
+  <section id="paquetes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Opciones Flexibles</span>
+        <h2>Packs e Individuales a Medida</h2>
+        <p>Elige un paquete listo para instalar o diseñamos una propuesta exclusiva para tu presupuesto. Precios referenciales en pesos mexicanos (MXN).</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="packages-grid">
+        <div class="package-card reveal">
+          <div>
+            <h3>Detalle Individual</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">Ideal para reuniones íntimas o sesiones de fotos.</p>
+            <div class="price">Desde $1,490 <small>MXN</small></div>
+            <ul class="package-list">
+              <li>Guirnalda orgánica de globos (2 a 3 m)</li>
+              <li>1 estructura o mampara decorativa</li>
+              <li>Acentos en flores artificiales o follaje</li>
+              <li>Paleta de colores a elección</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/522283555664?text=Hola%20Tiendas%20Minde%2C%20me%20interesa%20cotizar%20un%20Detalle%20Individual." target="_blank" rel="noopener" class="btn-secondary" style="justify-content: center;">Solicitar opción</a>
+        </div>
+
+        <div class="package-card featured reveal">
+          <span class="ribbon">Más solicitado</span>
+          <div>
+            <h3>Pack Celebración</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">Perfecto para cumpleaños, graduaciones y XV años.</p>
+            <div class="price">Desde $3,890 <small>MXN</small></div>
+            <ul class="package-list">
+              <li>Set principal con 2 o 3 mamparas y telas</li>
+              <li>Diseño amplio de globos con efecto elegante</li>
+              <li>Arreglos con flores naturales o artificiales</li>
+              <li>Mesas cilindro y bases para pastel</li>
+              <li>Montaje y desmontaje incluidos</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/522283555664?text=Hola%20Tiendas%20Minde%2C%20me%20interesa%20el%20Pack%20Celebraci%C3%B3n." target="_blank" rel="noopener" class="btn-primary" style="justify-content: center;">Apartar fecha</a>
+        </div>
+
+        <div class="package-card reveal">
+          <div>
+            <h3>Diseño a Medida</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted);">Producción integral para bodas y grandes eventos.</p>
+            <div class="price">Personalizado <small>MXN</small></div>
+            <ul class="package-list">
+              <li>Propuesta visual personalizada previa</li>
+              <li>Combinación completa de telas, flores y globos</li>
+              <li>Back principal, entrada y centros de mesa</li>
+              <li>Asesoría en colores y distribución</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/522283555664?text=Hola%20Tiendas%20Minde%2C%20quiero%20un%20Dise%C3%B1o%20a%20Medida%20para%20mi%20evento." target="_blank" rel="noopener" class="btn-secondary" style="justify-content: center;">Diseñar mi evento</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería de Inspiración -->
+  <section id="galeria" style="background-color: var(--beige-soft);">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Portafolio Visual</span>
+        <h2>Inspiración Tiendas Minde</h2>
+        <p>Explora algunas ideas de nuestros montajes y combinaciones de texturas.</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="filter-buttons reveal">
+        <button class="filter-btn active" onclick="filterGallery('todos', this)">Todos</button>
+        <button class="filter-btn" onclick="filterGallery('xv', this)">XV Años</button>
+        <button class="filter-btn" onclick="filterGallery('bodas', this)">Bodas</button>
+        <button class="filter-btn" onclick="filterGallery('cumple', this)">Cumpleaños</button>
+        <button class="filter-btn" onclick="filterGallery('graduacion', this)">Graduaciones</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal" data-category="xv">
+          <!-- REEMPLAZAR IMAGEN: Galería 1 -->
+          <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="XV Años Rosa Dorado">
+          <div class="gallery-overlay">
+            <h4>Escenario Rosa Dorado</h4>
+            <span>XV Años • Telas y Flores</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bodas">
+          <!-- REEMPLAZAR IMAGEN: Galería 2 -->
+          <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80" alt="Boda Beige y Dorado">
+          <div class="gallery-overlay">
+            <h4>Altar Romántico Beige</h4>
+            <span>Bodas • Flores Naturales</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="cumple">
+          <!-- REEMPLAZAR IMAGEN: Galería 3 -->
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Cumpleaños Globos Orgánicos">
+          <div class="gallery-overlay">
+            <h4>Arco Orgánico Dorado</h4>
+            <span>Cumpleaños • Globos & Follaje</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="graduacion">
+          <!-- REEMPLAZAR IMAGEN: Galería 4 -->
+          <img src="https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=800&q=80" alt="Set de Graduación">
+          <div class="gallery-overlay">
+            <h4>Photo Opportunity Gala</h4>
+            <span>Graduaciones • Pack Completo</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="bodas">
+          <!-- REEMPLAZAR IMAGEN: Galería 5 -->
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Mesa Principal Boda">
+          <div class="gallery-overlay">
+            <h4>Mesa de Honor Cálida</h4>
+            <span>Bodas • Telas & Cristalería</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="xv">
+          <!-- REEMPLAZAR IMAGEN: Galería 6 -->
+          <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Recepción XV Años">
+          <div class="gallery-overlay">
+            <h4>Recepción Floral</h4>
+            <span>XV Años • Diseño a Medida</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section id="proceso">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Paso a Paso</span>
+        <h2>Así trabajamos tu evento</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-box reveal">
+          <div class="step-number">1</div>
+          <h3>Cuéntanos tu idea</h3>
+          <p>Envíanos la fecha, tipo de evento y los colores o referencias que te encantan por WhatsApp.</p>
+        </div>
+
+        <div class="step-box reveal">
+          <div class="step-number">2</div>
+          <h3>Propuesta y cotización</h3>
+          <p>Te presentamos opciones en pack o a medida con globos, telas y flores ajustadas a tu espacio.</p>
+        </div>
+
+        <div class="step-box reveal">
+          <div class="step-number">3</div>
+          <h3>Reserva tu fecha</h3>
+          <p>Apartamos tu día con anticipación y preparamos cada detalle personalizado.</p>
+        </div>
+
+        <div class="step-box reveal">
+          <div class="step-number">4</div>
+          <h3>Montaje impecable</h3>
+          <p>Instalamos todo puntualmente para que tú solo te dediques a disfrutar y tomar fotos increíbles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Experiencias Reales</span>
+        <h2>Lo que dicen nuestros clientes</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"La combinación de telas beige con globos en rosa dorado quedó espectacular para los XV de mi hija. Todos los invitados se tomaron fotos ahí."</p>
+          <div class="client-name">Mariana G.</div>
+          <div class="client-event">XV Años</div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Súper puntuales y detallistas. Pedimos flores naturales mezcladas con follaje para nuestra boda civil y superó por mucho lo que imaginábamos."</p>
+          <div class="client-name">Sofía & Daniel</div>
+          <div class="client-event">Boda</div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Contraté un pack para mi graduación y fue la mejor decisión. Elegante, sin complicaciones y con un acabado impecable."</p>
+          <div class="client-name">Valeria R.</div>
+          <div class="client-event">Graduación</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas Frecuentes -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <span>Resolvemos tus dudas</span>
+        <h2>Preguntas Frecuentes</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            ¿Con cuánto tiempo de anticipación debo apartar mi evento?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            Recomendamos apartar con al menos 2 a 4 semanas de anticipación para eventos grandes como bodas o XV años, y con 7 a 10 días para cumpleaños o detalles individuales (sujeto a disponibilidad de fecha).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            ¿Puedo combinar flores naturales y artificiales en un mismo diseño?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            ¡Por supuesto! Trabajamos con flores naturales, flores artificiales de alta calidad o una combinación estratégica de ambas para lograr volumen, frescura y optimizar tu presupuesto.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            ¿El servicio incluye montaje y recolección del mobiliario?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            Sí, en nuestros packs y diseños a medida nos encargamos de llevar, instalar y recoger las estructuras, mamparas, telas y bases al finalizar tu evento.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            ¿Puedo pedir una paleta de colores diferente a dorado y rosa dorado?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            Totalmente. Personalizamos los tonos de globos, telas y flores según la temática de tu fiesta o celebración.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cotizador Directo a WhatsApp -->
+  <section id="cotizar">
+    <div class="container">
+      <div class="cta-box reveal" style="text-align: center;">
+        <span class="badge">Atención Personalizada</span>
+        <h2 style="font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 0.6rem;">Cotiza tu decoración en minutos</h2>
+        <p style="color: var(--text-muted); max-width: 580px; margin: 0 auto;">Completa estos datos rápidos y te abriremos tu mensaje listo en WhatsApp para atenderte de inmediato.</p>
+
+        <form class="quote-form" onsubmit="sendWhatsAppQuote(event)">
+          <div class="form-group">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" placeholder="Ej. Ana López" required>
+          </div>
+
+          <div class="form-group">
+            <label for="evento">Tipo de evento</label>
+            <select id="evento">
+              <option value="XV Años">XV Años</option>
+              <option value="Boda">Boda</option>
+              <option value="Fiesta de Cumpleaños">Fiesta de Cumpleaños</option>
+              <option value="Graduación">Graduación</option>
+              <option value="Otro evento">Otro evento</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="modalidad">Modalidad</label>
+            <select id="modalidad">
+              <option value="Pack Celebración">Pack Celebración</option>
+              <option value="Detalle Individual">Detalle Individual</option>
+              <option value="Diseño a Medida">Diseño a Medida</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="fecha">Fecha aproximada</label>
+            <input type="date" id="fecha">
+          </div>
+
+          <div class="form-submit">
+            <button type="submit" class="btn-primary">Enviar solicitud a WhatsApp (228 355 5664)</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <a href="#inicio" class="logo">Tiendas <span>Minde</span></a>
+    <p>Decoración elegante con globos, telas, flores naturales y artificiales para XV años, bodas, cumpleaños y graduaciones.</p>
+    <div class="footer-links">
+      <a href="#eventos">Eventos</a>
+      <a href="#paquetes">Paquetes</a>
+      <a href="#galeria">Galería</a>
+      <a href="https://wa.me/522283555664" target="_blank" rel="noopener">WhatsApp: 228 355 5664</a>
+    </div>
+    <div class="copyright">
+      © 2026 Tiendas Minde. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/522283555664?text=Hola%20Tiendas%20Minde%2C%20quisiera%20informaci%C3%B3n%20sobre%20decoraci%C3%B3n%20de%20eventos." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 32 32"><path d="M16 .5C7.44.5.5 7.44.5 16c0 2.73.71 5.4 2.07 7.75L.38 31.62l8.08-2.12A15.42 15.42 0 0 0 16 31.5c8.56 0 15.5-6.94 15.5-15.5S24.56.5 16 .5zm0 28.34c-2.43 0-4.81-.65-6.89-1.88l-.49-.29-4.8 1.26 1.28-4.68-.32-.51A12.82 12.82 0 0 1 3.16 16C3.16 8.92 8.92 3.16 16 3.16S28.84 8.92 28.84 16 23.08 28.84 16 28.84zm7.05-9.61c-.39-.19-2.29-1.13-2.64-1.26-.35-.13-.61-.19-.87.19-.26.39-1 1.26-1.22 1.52-.23.26-.45.29-.84.1-.39-.19-1.64-.6-3.12-1.92-1.15-1.03-1.93-2.3-2.16-2.69-.23-.39-.02-.6.17-.79.17-.17.39-.45.58-.68.19-.23.26-.39.39-.65.13-.26.06-.48-.03-.68-.1-.19-.87-2.1-1.19-2.88-.31-.75-.63-.65-.87-.66h-.74c-.26 0-.68.1-1.03.48-.35.39-1.35 1.32-1.35 3.22s1.38 3.74 1.58 4c.19.26 2.72 4.15 6.59 5.82.92.4 1.64.64 2.2.82.92.29 1.76.25 2.42.15.74-.11 2.29-.94 2.61-1.84.32-.9.32-1.68.23-1.84-.1-.16-.36-.26-.75-.45z"/></svg>
+  </a>
+
+  <script>
+    // 1. Menú móvil
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('nav-menu').classList.remove('open');
+    }
+
+    // 2. Animación suave al hacer scroll (Intersection Observer)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // 3. Filtro de galería por tipo de evento
+    function filterGallery(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.gallery-item').forEach(item => {
+        if (category === 'todos' || item.dataset.category === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    // 4. Acordeón de Preguntas Frecuentes
+    function toggleFaq(button) {
+      const item = button.parentElement;
+      item.classList.toggle('active');
+    }
+
+    // 5. Envío de formulario directo a WhatsApp con datos prellenados
+    function sendWhatsAppQuote(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const evento = document.getElementById('evento').value;
+      const modalidad = document.getElementById('modalidad').value;
+      const fecha = document.getElementById('fecha').value;
+
+      let mensaje = `Hola Tiendas Minde, soy *${nombre}*. Me gustaría cotizar una decoración:
+`;
+      mensaje += `• *Evento:* ${evento}
+`;
+      mensaje += `• *Modalidad:* ${modalidad}
+`;
+      if (fecha) {
+        mensaje += `• *Fecha estimada:* ${fecha}
+`;
+      }
+      mensaje += `¿Me podrían compartir disponibilidad y opciones?`;
+
+      const url = `https://wa.me/522283555664?text=${encodeURIComponent(mensaje)}`;
+      window.open(url, '_blank', 'noopener');
+    }
+
+    // 6. Destellos dorados flotantes muy sutiles (Canvas ligero)
+    const canvas = document.getElementById('sparkle-canvas');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    class Sparkle {
+      constructor() {
+        this.reset();
+      }
+      reset() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 2.4 + 0.8;
+        this.speedY = -(Math.random() * 0.35 + 0.1);
+        this.speedX = (Math.random() - 0.5) * 0.2;
+        this.alpha = Math.random() * 0.5 + 0.15;
+        this.color = Math.random() > 0.5 ? '197, 160, 89' : '212, 154, 137';
+      }
+      update() {
+        this.y += this.speedY;
+        this.x += this.speedX;
+        if (this.y < -10) {
+          this.y = canvas.height + 10;
+          this.x = Math.random() * canvas.width;
+        }
+      }
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${this.color}, ${this.alpha})`;
+        ctx.fill();
+      }
+    }
+
+    for (let i = 0; i < 28; i++) {
+      particles.push(new Sparkle());
+    }
+
+    function animateSparkles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        p.update();
+        p.draw();
+      });
+      requestAnimationFrame(animateSparkles);
+    }
+    animateSparkles();
+  </script>
+</body>
+</html>
